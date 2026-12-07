@@ -293,19 +293,19 @@ The system runs entirely on **Geist** — Vercel's own type family. **Geist Sans
 
 ### Hierarchy
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
-|---|---|---|---|---|---|
-| `{typography.display-xl}` | 48px | 600 | 48px | -2.4px | Hero headline |
-| `{typography.heading-lg}` | 32px | 600 | 40px | -1.28px | Major section headings |
-| `{typography.heading-md}` | 20px | 600 | 28px | -0.4px | Sub-section / card headings |
-| `{typography.label-sm}` | 14px | 500 | 20px | -0.28px | Strong labels, nav emphasis |
-| `{typography.mono-eyebrow}` | 12px | 500 | 16px | 0 | Uppercase Geist Mono section eyebrows |
-| `{typography.body-lg}` | 16px | 400 | 24px | 0 | Lead paragraphs, large body |
-| `{typography.body-md}` | 14px | 400 | 20px | 0 | Default body, nav links, table cells |
-| `{typography.body-sm}` | 12px | 400 | 16px | 0 | Captions, footnotes, metadata |
-| `{typography.button-lg}` | 16px | 500 | 20px | 0 | Marketing pill button labels |
-| `{typography.button-md}` | 14px | 500 | 20px | 0 | Nav / app button labels |
-| `{typography.code}` | 14px | 400 | 20px | 0 | Code blocks, inline code (Geist Mono) |
+| Token                       | Size | Weight | Line Height | Letter Spacing | Use                                   |
+| --------------------------- | ---- | ------ | ----------- | -------------- | ------------------------------------- |
+| `{typography.display-xl}`   | 48px | 600    | 48px        | -2.4px         | Hero headline                         |
+| `{typography.heading-lg}`   | 32px | 600    | 40px        | -1.28px        | Major section headings                |
+| `{typography.heading-md}`   | 20px | 600    | 28px        | -0.4px         | Sub-section / card headings           |
+| `{typography.label-sm}`     | 14px | 500    | 20px        | -0.28px        | Strong labels, nav emphasis           |
+| `{typography.mono-eyebrow}` | 12px | 500    | 16px        | 0              | Uppercase Geist Mono section eyebrows |
+| `{typography.body-lg}`      | 16px | 400    | 24px        | 0              | Lead paragraphs, large body           |
+| `{typography.body-md}`      | 14px | 400    | 20px        | 0              | Default body, nav links, table cells  |
+| `{typography.body-sm}`      | 12px | 400    | 16px        | 0              | Captions, footnotes, metadata         |
+| `{typography.button-lg}`    | 16px | 500    | 20px        | 0              | Marketing pill button labels          |
+| `{typography.button-md}`    | 14px | 500    | 20px        | 0              | Nav / app button labels               |
+| `{typography.code}`         | 14px | 400    | 20px        | 0              | Code blocks, inline code (Geist Mono) |
 
 ### Principles
 - Display type is defined by tight negative tracking — the larger the heading, the tighter (-2.4px at hero scale, -1.28px at section scale). Body type sits at neutral spacing.
@@ -334,12 +334,12 @@ Whitespace is structural. The near-white canvas and generous section padding do 
 ### Responsive Strategy
 
 #### Breakpoints
-| Name | Width | Key Changes |
-|---|---|---|
-| Mobile | ≤ 640px | Single-column stacks; nav → menu trigger; hero type scales down; pill CTAs go full-width |
-| Tablet | 768px | 2-up card grids; condensed nav |
-| Laptop | 1024px | 3–4-up grids; full nav row |
-| Desktop | 1200px+ | Centered max-width container, full multi-column grids |
+| Name    | Width   | Key Changes                                                                              |
+| ------- | ------- | ---------------------------------------------------------------------------------------- |
+| Mobile  | ≤ 640px | Single-column stacks; nav → menu trigger; hero type scales down; pill CTAs go full-width |
+| Tablet  | 768px   | 2-up card grids; condensed nav                                                           |
+| Laptop  | 1024px  | 3–4-up grids; full nav row                                                               |
+| Desktop | 1200px+ | Centered max-width container, full multi-column grids                                    |
 
 #### Touch Targets
 Marketing pill CTAs (`{components.button-primary}`) and nav buttons clear the 44px WCAG-AAA target via line-height-driven height. Circular icon buttons (`{components.button-icon-circular}`) keep adequate hit area.
@@ -352,11 +352,11 @@ The hero mesh gradient is a CSS/SVG composition that scales fluidly. Feature ill
 
 ## Elevation & Depth
 
-| Level | Treatment | Use |
-|---|---|---|
-| 0 — Flat | 1px hairline (`{colors.hairline}`), no shadow | Default feature cards, inputs, dividers, the canvas |
-| 1 — Whisper | Border + `0px 1px 1px rgba(0,0,0,0.04)` micro-shadow | Lightly-raised cards |
-| 2 — Floating | Layered soft shadow (`0px 2px 2px` + `0px 8px 16px -4px` low-alpha black) + inset hairline | Menus, modals, tooltips |
+| Level        | Treatment                                                                                  | Use                                                 |
+| ------------ | ------------------------------------------------------------------------------------------ | --------------------------------------------------- |
+| 0 — Flat     | 1px hairline (`{colors.hairline}`), no shadow                                              | Default feature cards, inputs, dividers, the canvas |
+| 1 — Whisper  | Border + `0px 1px 1px rgba(0,0,0,0.04)` micro-shadow                                       | Lightly-raised cards                                |
+| 2 — Floating | Layered soft shadow (`0px 2px 2px` + `0px 8px 16px -4px` low-alpha black) + inset hairline | Menus, modals, tooltips                             |
 
 Depth is deliberately minimal. The system prefers a crisp 1px hairline plus the near-white-on-white surface step to a shadow; when a surface floats, it uses a finely-layered, very-low-alpha shadow stack rather than a single heavy drop.
 
@@ -367,15 +367,15 @@ The hero **mesh gradient** is the only atmospheric element — a soft multi-stop
 
 ### Border Radius Scale
 
-| Token | Value | Use |
-|---|---|---|
-| `{rounded.none}` | 0px | Full-bleed bands, dividers |
-| `{rounded.sm}` | 6px | Nav / app buttons, inputs |
-| `{rounded.md}` | 12px | Feature cards, code blocks |
-| `{rounded.lg}` | 16px | Pricing cards, larger panels |
-| `{rounded.pill-category}` | 64px | Category-tab pills (AI Apps / Web Apps) |
-| `{rounded.pill}` | 100px | Marketing CTA pills |
-| `{rounded.full}` | 9999px | Circular icon buttons, avatars, nav ghost links |
+| Token                     | Value  | Use                                             |
+| ------------------------- | ------ | ----------------------------------------------- |
+| `{rounded.none}`          | 0px    | Full-bleed bands, dividers                      |
+| `{rounded.sm}`            | 6px    | Nav / app buttons, inputs                       |
+| `{rounded.md}`            | 12px   | Feature cards, code blocks                      |
+| `{rounded.lg}`            | 16px   | Pricing cards, larger panels                    |
+| `{rounded.pill-category}` | 64px   | Category-tab pills (AI Apps / Web Apps)         |
+| `{rounded.pill}`          | 100px  | Marketing CTA pills                             |
+| `{rounded.full}`          | 9999px | Circular icon buttons, avatars, nav ghost links |
 
 The radius language is bimodal: tight 6px squares for functional chrome, full pills for marketing CTAs and category tabs, with 12–16px on content cards in between.
 
