@@ -4,8 +4,8 @@
     "file": "1win.md",
     "description": "Crypto casino and sportsbook. Near-black canvas, green action color.",
     "templateHash": "sha256:64d02d344cb16d68b6882054f35e3bfb7241ad60dc8b7f84f6636a7d1379496a",
-    "sourceCommit": null,
-    "sourceUpdatedAt": null
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
   },
   {
     "brand": "airbnb",
@@ -18,16 +18,32 @@
   {
     "brand": "airtable",
     "file": "airtable.md",
-    "description": "Spreadsheet-database hybrid. Colorful, friendly, structured data aesthetic.",
+    "description": "Spreadsheet-database hybrid. White editorial canvas, bold signature color cards.",
     "templateHash": "sha256:1d225e511213044d3c705bde50265ad010932bfd8a15740a144dd4f480128889",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+  },
+  {
+    "brand": "algolia",
+    "file": "algolia.md",
+    "description": "Search and discovery API. Midnight-navy bands, tightly tracked Sora headlines, electric-blue gradient CTAs.",
+    "templateHash": "sha256:a18f43e4a0f64829e2643fde44f819410a65ea7a20340f600cf4015c5a2d4108",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "aljazeera",
     "file": "aljazeera.md",
     "description": "Global news network. Dense Roboto headlines, orange-signed flat paper.",
     "templateHash": "sha256:37614fc72658ffa30faca01049bd1efa8a9baafa4750501405eeea66f149466a",
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
+  },
+  {
+    "brand": "anthropic",
+    "file": "anthropic.md",
+    "description": "AI safety lab. Warm ivory paper, sans lead-ins running into serif sentences, oat-toned pills.",
+    "templateHash": "sha256:4dc13ad8ce02ba5d4c19492fb68371945fec7d7ea1b25b6aa4a392b18b2890b1",
     "sourceCommit": null,
     "sourceUpdatedAt": null
   },
@@ -40,6 +56,22 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "arc",
+    "file": "arc.md",
+    "description": "Web browser. Single-page farewell letter, handwritten signature band, soft Exposure serif.",
+    "templateHash": "sha256:110a3ea874a631ec18ff415634f3494d1c7b02bcfaa6bb491bbd030d4a4c5287",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "basecamp",
+    "file": "basecamp.md",
+    "description": "Project management. Document-like pages on rotating pastel canvases, yellow marker highlights.",
+    "templateHash": "sha256:5f3dd3f563e05a6994dd1dd1d896b3dc60becea926e404e6167976dc16cba97b",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "binance",
     "file": "binance.md",
     "description": "Crypto exchange. Bold yellow accent on monochrome, trading-floor urgency.",
@@ -48,9 +80,17 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "bitbucket",
+    "file": "bitbucket.md",
+    "description": "Git code hosting. One saturated Atlassian blue, Charlie Display headlines, pill CTAs, angled color bands.",
+    "templateHash": "sha256:a33c1ac43f3c4cd38788003933130c93d3a9c9691e44975dfc568fc4027432e8",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "bmw",
     "file": "bmw.md",
-    "description": "Luxury automotive. Dark premium surfaces, precise German engineering aesthetic.",
+    "description": "Luxury automotive. Light canvas, corporate blue CTAs, dark navy hero bands.",
     "templateHash": "sha256:b7268279e7c98e85fb80890e06765f4ee8340ba1ea1ccb5a8a5b134de43dac3e",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -80,6 +120,30 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "character",
+    "file": "character.md",
+    "description": "AI companion chat. Quiet zinc-grey shell, single near-black pill CTA, floating sign-up card.",
+    "templateHash": "sha256:eed55fd768502058846e32f7ba25423393d62bb09f26bb1929debb024f9c5b6d",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "chase",
+    "file": "chase.md",
+    "description": "Consumer banking. Saturated Chase Blue, separate account-opening green, Open Sans throughout.",
+    "templateHash": "sha256:39714c3cf7a9eee76d997a0dc04cdd75c8e17367ea0ce4bc0da623947532f0b5",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "circleci",
+    "file": "circleci.md",
+    "description": "CI/CD platform. Cool-grey bands with deep navy panels, light Inter headlines.",
+    "templateHash": "sha256:3143afd66184ebb15089ab63f280ab5ef94aac314c04817b4d67f1444a8f1b8a",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "claude",
     "file": "claude.md",
     "description": "Anthropic's AI assistant. Warm terracotta accent, clean editorial layout.",
@@ -90,7 +154,7 @@
   {
     "brand": "clay",
     "file": "clay.md",
-    "description": "Creative agency. Organic shapes, soft gradients, art-directed layout.",
+    "description": "GTM data platform. Claymation illustrations, saturated single-color cards.",
     "templateHash": "sha256:1abd803a207fbe950a06e155adcd6013c2e149b13e7b88844f5069f9d3d99eb3",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -106,7 +170,7 @@
   {
     "brand": "cohere",
     "file": "cohere.md",
-    "description": "Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic.",
+    "description": "Enterprise AI platform. Stark white editorial space, deep green-black product bands.",
     "templateHash": "sha256:1c49a5a5f88d43841d4f4afa33831328d47a5715048700a3b75086a822575883",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -122,7 +186,7 @@
   {
     "brand": "composio",
     "file": "composio.md",
-    "description": "Tool integration platform. Modern dark with colorful integration icons.",
+    "description": "Tool integration platform. Near-black surfaces, single electric-blue accent.",
     "templateHash": "sha256:e7db886dabecca61f29b83e8f46d7a1e8a43889d30b81bc6e48162ccaafcbb2f",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -130,10 +194,26 @@
   {
     "brand": "cursor",
     "file": "cursor.md",
-    "description": "AI-first code editor. Sleek dark interface, gradient accents.",
+    "description": "AI-first code editor. Warm cream editorial canvas, single orange accent.",
     "templateHash": "sha256:a3db9b3019dc2f514fdee7cd0ca0a5232c0bd0119e23178e8eebaf6916258d9d",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+  },
+  {
+    "brand": "databricks",
+    "file": "databricks.md",
+    "description": "Data and AI platform. White and warm-stone bands, deep navy-teal sections, DM Sans and DM Mono.",
+    "templateHash": "sha256:a2dbd34d69b113df580bac3b5a35991905ca6d68ffeaf71f56c2abea7edf95ed",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "deepseek",
+    "file": "deepseek.md",
+    "description": "Open-weight LLM lab. Glass prompt box in a pale blue sky, thin Montserrat headlines.",
+    "templateHash": "sha256:b82600e89950e0bdca21cefce5f5c997bdb749bc2055ed3532b78800ddc0c880",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "dell-1996",
@@ -142,6 +222,14 @@
     "templateHash": "sha256:7e7fb41b019fd4fdc283a740c10c8f7d98f83ec7c89901ab88b480e0dabf6a6c",
     "sourceCommit": "5fa2b7959cd92245176216d4df1cab2af520342e",
     "sourceUpdatedAt": "2026-05-30T19:36:53+03:00"
+  },
+  {
+    "brand": "deloitte",
+    "file": "deloitte.md",
+    "description": "Global consultancy. Charcoal navigation, photographic hero scrims, decisive teal accent.",
+    "templateHash": "sha256:08252e901a83ff66a75540f566f7736483a3982225e4e4c88088ab8bf2104827",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "discord",
@@ -156,13 +244,29 @@
     "file": "dji.md",
     "description": "Drone and camera maker. Studio product tiles, engineering-blue pills.",
     "templateHash": "sha256:c8a57520b87286869a88cdd2c07f21080ebda9fb3eee315b11d95c752582c1a9",
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
+  },
+  {
+    "brand": "docker",
+    "file": "docker.md",
+    "description": "Container platform. Warm off-white with near-black and electric-blue bands, GT Planar type.",
+    "templateHash": "sha256:2b773b97a21436f50873139865348541f2a9bcba001544ac0a09070b8d8df01b",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "dribbble",
+    "file": "dribbble.md",
+    "description": "Designer showcase and hiring. Gallery-first white pages, Mona Sans, near-black pills, pink accents.",
+    "templateHash": "sha256:694910453ace5c1a8f1445bdfec5654d874a9dd9db8769031ee90dcb8b527adc",
     "sourceCommit": null,
     "sourceUpdatedAt": null
   },
   {
     "brand": "elevenlabs",
     "file": "elevenlabs.md",
-    "description": "AI voice platform. Dark cinematic UI, audio-waveform aesthetics.",
+    "description": "AI voice platform. Off-white editorial canvas, soft pastel gradient orbs.",
     "templateHash": "sha256:3b359acfaafadbb499c7ed3eebe813a76e0be497a7157b77de207fe275068a66",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -170,7 +274,7 @@
   {
     "brand": "expo",
     "file": "expo.md",
-    "description": "React Native platform. Dark theme, tight letter-spacing, code-centric.",
+    "description": "React Native platform. Pure white canvas, sky-blue gradient wash, black CTAs.",
     "templateHash": "sha256:1be7e129b6f75afaa12318a7c51ab22f6f74a214dec22c4827cecc519f112363",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -186,7 +290,7 @@
   {
     "brand": "figma",
     "file": "figma.md",
-    "description": "Collaborative design tool. Vibrant multi-color, playful yet professional.",
+    "description": "Collaborative design tool. Black-and-white editorial frame, pastel color blocks.",
     "templateHash": "sha256:716ce8431f47eb8b8135552710e3c4d538bccccf1202e4ceac5428c9aada9972",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -200,9 +304,57 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "gamma",
+    "file": "gamma.md",
+    "description": "AI presentations. Starry navy night to bright sky gradients, rounded ES Build display type.",
+    "templateHash": "sha256:a14988b87351f8176f51bb3684b9557b88ebb3dc2ffa1816090a07239647a139",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "gemini",
+    "file": "gemini.md",
+    "description": "Google's AI assistant. Warm off-white chat shell, floating prompt pill, soft sky-blue glow.",
+    "templateHash": "sha256:7643bf46e1286786fc133481d05f501fc1515180b1b72cd73c3585e204c8c74f",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "ghost",
+    "file": "ghost.md",
+    "description": "Open-source publishing. Bold Inter, white, slate and navy bands, small black 6px buttons.",
+    "templateHash": "sha256:a38e0be87f38c296247a0bd0459406c7026b2fde7d74a5ba7e4a9e24a342f400",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "gitbook",
+    "file": "gitbook.md",
+    "description": "Documentation platform. Paper-white pages, warm near-black pills, hot-orange headline highlight.",
+    "templateHash": "sha256:7c6e34b935470065efdda5b0299896755ef529ed212b0917c684954757e98df0",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "github",
+    "file": "github.md",
+    "description": "Code hosting platform. Graph-paper grid framing, light and pure-black themes, Mona Sans headlines.",
+    "templateHash": "sha256:13b1a4816cb5ccedf4003238ddd1049fd8764ba7b9941bf6ca1a9fb10c52c358",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "gitlab",
+    "file": "gitlab.md",
+    "description": "DevSecOps platform. Square-cornered graphite and paper-white bands, GitLab Sans, gradient accents.",
+    "templateHash": "sha256:d70969ae8affad227f678ee7a5959ed22e7166b876354ff682e2f73aac8d5a97",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "hashicorp",
     "file": "hashicorp.md",
-    "description": "Infrastructure automation. Enterprise-clean, black and white.",
+    "description": "Infrastructure automation. Near-black canvas, per-product accent colors.",
     "templateHash": "sha256:d2df9be72d867e48d318fd18db04e60a78357c27e392ab921fc2ba7f46951442",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -216,6 +368,14 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "huggingface",
+    "file": "huggingface.md",
+    "description": "AI model hub. Developer-dense white hub, black pill buttons, IBM Plex Mono repo names.",
+    "templateHash": "sha256:37c836fa1a62045253c5450600a803b3bfd7746f37d34727ed1c23072088f176",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "ibm",
     "file": "ibm.md",
     "description": "Enterprise technology. Carbon design system, structured blue palette.",
@@ -226,23 +386,31 @@
   {
     "brand": "intercom",
     "file": "intercom.md",
-    "description": "Customer messaging. Friendly blue palette, conversational UI patterns.",
+    "description": "Customer messaging. Soft cream-white canvas, single Fin Orange accent.",
     "templateHash": "sha256:962be23cd947e87a86b2ffbc0440e9d0808243a6ef3af2aa04e8e7cc04d48ba3",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+  },
+  {
+    "brand": "jenkins",
+    "file": "jenkins.md",
+    "description": "Open-source automation server. Document-first white pages, charcoal top bar, cerulean footer.",
+    "templateHash": "sha256:2095cd5e7652741f6d71a027288b7132c5e11e73fd2d70d0a6017bec6a89f1e3",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "jobright",
     "file": "jobright.md",
     "description": "AI job-hunting platform. Spring-mint green, black pill buttons.",
     "templateHash": "sha256:9e682194e3f846915164189538741133ab1e2779730677e92d28f873f782999b",
-    "sourceCommit": null,
-    "sourceUpdatedAt": null
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
   },
   {
     "brand": "kraken",
     "file": "kraken.md",
-    "description": "Crypto trading. Purple-accented dark UI, data-dense dashboards.",
+    "description": "Crypto trading. White backgrounds, commanding Kraken Purple.",
     "templateHash": "sha256:41bcbd5642c926a549f0d50f1151484c5776b4536233240c8415cfb79bcf1f38",
     "sourceCommit": "d2a7eb2d1e4ca5f5272be4bec46a5f35f7f01edd",
     "sourceUpdatedAt": "2026-04-09T18:04:01+03:00"
@@ -256,6 +424,14 @@
     "sourceUpdatedAt": "2026-04-09T18:04:01+03:00"
   },
   {
+    "brand": "langchain",
+    "file": "langchain.md",
+    "description": "Agent engineering platform. Near-black canvas lit in ice blue, ultra-light headlines, monospaced UI voice.",
+    "templateHash": "sha256:32d5bf2dbaa2374e338227ef063950e8c93ee21e70ba2449855d408c1de96050",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "linear.app",
     "file": "linear.app.md",
     "description": "Project management. Ultra-minimal, precise, purple accent.",
@@ -264,9 +440,17 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "loom",
+    "file": "loom.md",
+    "description": "Async video messaging. Crisp white paper, confident cobalt blue, pillowy rounded surfaces.",
+    "templateHash": "sha256:fd7db1b91ac78b49ac19502ad2bc2eb0e424a21fea927fbbca40969e7d447e8f",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "lovable",
     "file": "lovable.md",
-    "description": "AI full-stack builder. Playful gradients, friendly dev aesthetic.",
+    "description": "AI full-stack builder. Creamy parchment background, warm restraint.",
     "templateHash": "sha256:92790895c833104072643929ba56ebbf42c8f88ffb7bff1926462545d0ace6c7",
     "sourceCommit": "d2a7eb2d1e4ca5f5272be4bec46a5f35f7f01edd",
     "sourceUpdatedAt": "2026-04-09T18:04:01+03:00"
@@ -280,12 +464,20 @@
     "sourceUpdatedAt": "2026-04-16T11:35:45+03:00"
   },
   {
+    "brand": "mckinsey",
+    "file": "mckinsey.md",
+    "description": "Management consulting. Light oversized headlines, full-bleed photography, zero-radius corners.",
+    "templateHash": "sha256:d7052c09ccbf64a001cc1dd18c428bcf8c6761393370851f328b37a4263824a4",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "mercury",
     "file": "mercury.md",
     "description": "Startup banking platform. Ink-violet night, indigo action pill.",
     "templateHash": "sha256:dabb3683422a9841369b0db53ff13ed375b0b6f019157a5c90e9fca165cc111f",
-    "sourceCommit": null,
-    "sourceUpdatedAt": null
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
   },
   {
     "brand": "meta",
@@ -296,9 +488,17 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "midjourney",
+    "file": "midjourney.md",
+    "description": "AI image generation. Midnight-indigo landing in JetBrains Mono, glass pill buttons, near-white app shell.",
+    "templateHash": "sha256:54a20b3c30d41502b1e2b4f15b17f0d30fc8e67ffe3dc31bff6ebe307c55609e",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "minimax",
     "file": "minimax.md",
-    "description": "AI model provider. Bold dark interface with neon accents.",
+    "description": "AI model provider. White canvas, black pill CTAs, vibrant gradient product cards.",
     "templateHash": "sha256:2658b96488bb629749259b152c5ba2912a0e8feb6a03477e265879abd9264c50",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -322,18 +522,26 @@
   {
     "brand": "mistral.ai",
     "file": "mistral.ai.md",
-    "description": "Open-weight LLM provider. French-engineered minimalism, purple-toned.",
+    "description": "Open-weight LLM provider. Sunset gradients, warm cream surfaces, orange CTAs.",
     "templateHash": "sha256:e56a8eeb44ed6e9522c59cd59ddf1d2ace9e435265cce25f8367b4e4b473f13d",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
-    "brand": "mobbin",
-    "file": "mobbin.md",
-    "description": "UI reference library. Gallery-white monochrome, stadium pills, electric blue accent.",
-    "templateHash": "sha256:e4d02866aa9222ad64e22b22a61a8aeb956a7e29fbbe800321d08aecc026b8f2",
-    "sourceCommit": "3f2c0d7ae37f604be56197ca397ae801be34f774",
-    "sourceUpdatedAt": "2026-08-29T14:25:07+03:00"
+    "brand": "mixpanel",
+    "file": "mixpanel.md",
+    "description": "Product analytics. Pale hairline-ruled pages, Garnett type, prismatic violet-to-coral glow.",
+    "templateHash": "sha256:b6794899dc9abaf659021c18249039e8a6600d8b9baff3e6acca5d06f77ebd3a",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "monday",
+    "file": "monday.md",
+    "description": "Work OS. Heavy Poppins display, electric-indigo CTA, multi-status accent palette.",
+    "templateHash": "sha256:cd4032a3d605c1776a08cbdd733cd60dd463e1e29c9f88fc38e7d2cbf73733f9",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "mongodb",
@@ -348,14 +556,22 @@
     "file": "mydealz.md",
     "description": "German deals community. Dense card feed, hot and cold voting.",
     "templateHash": "sha256:598698a1bd0824260d57eb21f728b79cd702916f918de2b6f39b3720ba727872",
-    "sourceCommit": null,
-    "sourceUpdatedAt": null
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
   },
   {
     "brand": "nerdwallet",
     "file": "nerdwallet.md",
     "description": "Personal finance comparison platform. Deep spruce green, mint washes.",
     "templateHash": "sha256:478475273beb642f0661fb1aef7107bac5cde69250794bc148b28ee2c61960c7",
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
+  },
+  {
+    "brand": "netlify",
+    "file": "netlify.md",
+    "description": "Web deployment platform. Large rounded white stages, tight Systemia headlines, electric-cyan pill.",
+    "templateHash": "sha256:8cabce6204145e2ec9ab9a358532c7b0ed2fabd22af078e14388ad8fb13538c4",
     "sourceCommit": null,
     "sourceUpdatedAt": null
   },
@@ -378,10 +594,18 @@
   {
     "brand": "notion",
     "file": "notion.md",
-    "description": "All-in-one workspace. Warm minimalism, serif headings, soft surfaces.",
+    "description": "All-in-one workspace. Off-white canvas, near-black Inter type, one confident blue.",
     "templateHash": "sha256:6dd125ef080ed34f063fe8cd7b274359125aaab57bba4570b60423314951cd48",
     "sourceCommit": "0124b215e8b91dddab7d002f9717674c9ac1c13d",
     "sourceUpdatedAt": "2026-06-04T11:15:07+03:00"
+  },
+  {
+    "brand": "nuxt",
+    "file": "nuxt.md",
+    "description": "Vue framework. Dark-native neutrals, Outfit display type, single mint-green accent.",
+    "templateHash": "sha256:534c612c7a4db88aee3b6c1263d92c5a8ad800fd350509ab0a894e7ccca7a813",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "nvidia",
@@ -400,9 +624,17 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "openai",
+    "file": "openai.md",
+    "description": "AI research and products. Editorial near-monochrome stage, black ink on paper white, full-bleed imagery.",
+    "templateHash": "sha256:9f758c5bcf24f7bbb226a164b659c828f076d6b8b7edca49ca6a5ddd7245192e",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "opencode.ai",
     "file": "opencode.ai.md",
-    "description": "AI coding platform. Developer-centric dark theme.",
+    "description": "AI coding platform. Warm cream canvas, fully monospaced, terminal-native.",
     "templateHash": "sha256:d1a8893c4b8ac90b1e86230eee2effa8bd15add3582853477920e32432336dda",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -412,14 +644,38 @@
     "file": "oracle.md",
     "description": "Enterprise cloud and database software. Warm neutral ladder, charcoal-only actions.",
     "templateHash": "sha256:23f03014c1654ff72e9a2185f1c3d1f3b51eabc8124c14f6ddd51b17a36a85a6",
-    "sourceCommit": null,
-    "sourceUpdatedAt": null
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
   },
   {
     "brand": "oura",
     "file": "oura.md",
     "description": "Smart ring wellness brand. Warm paper cream, editorial serif.",
     "templateHash": "sha256:8674dbeb48bf7e3ff5271e79a6222084118ba1630db4a2199d1492568850fa08",
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
+  },
+  {
+    "brand": "palantir",
+    "file": "palantir.md",
+    "description": "Data and enterprise software. Editorial headlines, stone-grey surfaces, restrained green accents.",
+    "templateHash": "sha256:e204a1203ce06d17fcccb9f2d8d5709ad3866beab84ad80023ac10d462119eb5",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "paypal",
+    "file": "paypal.md",
+    "description": "Digital payments. Monochrome-first, colossal weight-900 headlines, full-bleed color moments.",
+    "templateHash": "sha256:e25883279aa0d17fa9fc638020ac8ed26e470670fc8edcac02e4552692ea8da3",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "perplexity",
+    "file": "perplexity.md",
+    "description": "AI answer engine. Near-white app shell, teal-navy ink instead of black, translucent tonal fills.",
+    "templateHash": "sha256:b38558853e1d0a9674a92a929125d1102a4a1d83d7be99c107304fd1183e83b5",
     "sourceCommit": null,
     "sourceUpdatedAt": null
   },
@@ -432,6 +688,14 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "planetscale",
+    "file": "planetscale.md",
+    "description": "Serverless database. Plain-text manual look, single 16px monospace size, ASCII diagrams.",
+    "templateHash": "sha256:8650bd2ae5ceaca24b0d2d23c3b995d34e832122f12edc8625ff4b3ba4a6516f",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "playstation",
     "file": "playstation.md",
     "description": "Gaming console retail. Three-surface channel layout, quiet-authority display type, cyan hover-scale.",
@@ -442,15 +706,31 @@
   {
     "brand": "posthog",
     "file": "posthog.md",
-    "description": "Product analytics. Playful hedgehog branding, developer-friendly dark UI.",
+    "description": "Product analytics. Warm cream canvas, hand-drawn hedgehogs, yellow-orange CTA.",
     "templateHash": "sha256:01f497f751d56296bfcd5eb8806325a4bb4786d364941ec6e65c65fa9ee6d362",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "prisma",
+    "file": "prisma.md",
+    "description": "TypeScript ORM and database. Soft white cards on paper grain, near-black pills, Sora display.",
+    "templateHash": "sha256:63dfc91e799dc987a15af825c1b7a615d51d5a4b70dea40974795e35e8a6b666",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "ramp",
+    "file": "ramp.md",
+    "description": "Spend management. Near-monochrome white and stone, one grotesque face, acid-lime primary.",
+    "templateHash": "sha256:ccad6e0129e50f0a339e22224670e84a4d7835a3033931372cbef990b9022579",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "raycast",
     "file": "raycast.md",
-    "description": "Productivity launcher. Sleek dark chrome, vibrant gradient accents.",
+    "description": "Productivity launcher. Near-black canvas, hairline borders, command-palette cards.",
     "templateHash": "sha256:6e2c5137e4d914b70996d589688374a801b6f29a35c9c019c22abb5e0170bda3",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -458,7 +738,7 @@
   {
     "brand": "renault",
     "file": "renault.md",
-    "description": "French automotive. Vibrant aurora gradients, NouvelR typography, bold energy.",
+    "description": "French automotive. Black-and-white canvas, Sunlight Yellow accent, NouvelR typography.",
     "templateHash": "sha256:45360c1738e1ec42d978c511b4fbd63b2bf099395bd4c9cbdd1aa117c814b25e",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -466,23 +746,39 @@
   {
     "brand": "replicate",
     "file": "replicate.md",
-    "description": "Run ML models via API. Clean white canvas, code-forward.",
+    "description": "Run ML models via API. Warm cream canvas, hot-orange accent, oversized display type.",
     "templateHash": "sha256:c22062d7b4174bf9ced7bc61c48389086cf6eed96a958e098ee70389893b0a15",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "replit",
+    "file": "replit.md",
+    "description": "AI app builder and IDE. Warm cream canvas, glowing prompt box, orange actions, peach bento tiles.",
+    "templateHash": "sha256:a6a30dcdd66f2b50480404eb9cc8030802b8c38674e6eebf60627e0336c1a76a",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "resend",
     "file": "resend.md",
-    "description": "Email API. Minimal dark theme, monospace accents.",
+    "description": "Email API. Near-black canvas, oversized editorial serif headlines.",
     "templateHash": "sha256:99536f1b2380511a539f7f3466d46d351e4bf35a5af0c0df395bdc20af05c9be",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "retool",
+    "file": "retool.md",
+    "description": "Internal-tools builder. Warm charcoal and bone, light Saans headlines, bone pill buttons, hairline grids.",
+    "templateHash": "sha256:d4e0efba9e26856c61e423d734994d0897d20f9b2ed3eef276e3475c2284b1a4",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "revolut",
     "file": "revolut.md",
-    "description": "Digital banking. Sleek dark interface, gradient cards, fintech precision.",
+    "description": "Digital banking. Stark black canvas, cobalt-violet accent, oversized display type.",
     "templateHash": "sha256:b7fa8473315541f5d7e7d76f68a77105d255e6dae00d31d5eb34621d1d52de59",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -490,31 +786,31 @@
   {
     "brand": "runwayml",
     "file": "runwayml.md",
-    "description": "AI video generation. Cinematic dark UI, media-rich layout.",
-    "templateHash": "sha256:fad82f15370701e16b2212faea1f38d1c79841c54b434e344cff1f42506b388c",
-    "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
-    "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+    "description": "AI video generation. Cinematic photo heroes, paper-white monochrome editorial.",
+    "templateHash": "sha256:d542836a644d7252986133d884ff6603a97fc4f3b1e088119d304d73598108ff",
+    "sourceCommit": "3b3c4549c6afadcbf2b0350621aee8138867c930",
+    "sourceUpdatedAt": "2026-11-13T18:52:51+00:00"
   },
   {
     "brand": "sanity",
     "file": "sanity.md",
     "description": "Headless CMS. Red accent, content-first editorial layout.",
-    "templateHash": "sha256:e083c51660ddb67802c399139d12fde9e9171409d077f6d241d3f174d3091059",
-    "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
-    "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+    "templateHash": "sha256:110f1bfb78eb9fd3282d7163c0b53c1041f888413ac7429402931a2569668210",
+    "sourceCommit": "3b3c4549c6afadcbf2b0350621aee8138867c930",
+    "sourceUpdatedAt": "2026-11-13T18:52:51+00:00"
   },
   {
     "brand": "sap",
     "file": "sap.md",
     "description": "Enterprise business software. White canvas, flat blue bands.",
     "templateHash": "sha256:f14c951d6112efce488f56d189b9bcdf58f5b9f87ae1e2ee68f062e6a6967d97",
-    "sourceCommit": null,
-    "sourceUpdatedAt": null
+    "sourceCommit": "a0b76236eef8c617ab8c1b51e772eef41691d88c",
+    "sourceUpdatedAt": "2026-10-12T16:16:11+03:00"
   },
   {
     "brand": "sentry",
     "file": "sentry.md",
-    "description": "Error monitoring. Dark dashboard, data-dense, pink-purple accent.",
+    "description": "Error monitoring. Deep purple-violet canvas, electric lime accents, illustrated mascots.",
     "templateHash": "sha256:379ec92544457bdf25f4d4375e4e20da9c12d392a4bfe962586286f358267716",
     "sourceCommit": "a354e201324b815ce7ce84532ed7333432d4c97e",
     "sourceUpdatedAt": "2026-05-29T15:36:56-07:00"
@@ -523,25 +819,41 @@
     "brand": "shopify",
     "file": "shopify.md",
     "description": "E-commerce platform. Dark-first cinematic, neon green accent, ultra-light type.",
-    "templateHash": "sha256:bcf85df8bbee93a045647c2dd42ed551c0aebaed8e81bc5aece5a50fb8da03c8",
-    "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
-    "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+    "templateHash": "sha256:7557ff6eb60ca33b8c6ccb8efb1da00043b974be6407550eca5f90648e53de15",
+    "sourceCommit": "3b3c4549c6afadcbf2b0350621aee8138867c930",
+    "sourceUpdatedAt": "2026-11-13T18:52:51+00:00"
+  },
+  {
+    "brand": "sketch",
+    "file": "sketch.md",
+    "description": "Mac design tool. Reckless serif over Inter, soft grey canvases, glossy black pills with pastel halos.",
+    "templateHash": "sha256:7bf9a0b1cbc73d7fc2c92114f2dceed8102ab649743796f6219d70257684e83b",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "slack",
     "file": "slack.md",
     "description": "Workplace messaging brand. Deep-aubergine primary with cream-lavender hero gradients and pill CTAs.",
-    "templateHash": "sha256:97e18ccff81b6e20efbbea8604dfcf8252c6b5a934854fca3d15d8c0ef9699d8",
-    "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
-    "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+    "templateHash": "sha256:6f35ee9f8ce00e2556b4135793565b7ddd20b54fd80ce4ad1bff81b3e8c7d9aa",
+    "sourceCommit": "3b3c4549c6afadcbf2b0350621aee8138867c930",
+    "sourceUpdatedAt": "2026-11-13T18:52:51+00:00"
+  },
+  {
+    "brand": "snowflake",
+    "file": "snowflake.md",
+    "description": "Data cloud. White and cool-grey bands, one sky-blue action color, heavy Texta display type.",
+    "templateHash": "sha256:7c4500f04df3476e6490976cdc1248d02025b01a76af192ac814653a0b5c3302",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "spacex",
     "file": "spacex.md",
     "description": "Space technology. Stark black and white, full-bleed imagery, futuristic.",
-    "templateHash": "sha256:748fbc837b8e43259571143398e585f519be3c9a8cfeea1deb837a012bb5f20a",
-    "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
-    "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+    "templateHash": "sha256:edf77e927ca68c384490f446055101f40573e8c00c44ec2d24a5717220ecae7a",
+    "sourceCommit": "3b3c4549c6afadcbf2b0350621aee8138867c930",
+    "sourceUpdatedAt": "2026-11-13T18:52:51+00:00"
   },
   {
     "brand": "spotify",
@@ -552,6 +864,14 @@
     "sourceUpdatedAt": "2026-04-09T18:04:01+03:00"
   },
   {
+    "brand": "squareup",
+    "file": "squareup.md",
+    "description": "Commerce platform. High-contrast display serif, geometric sans, Square Blue pill CTAs.",
+    "templateHash": "sha256:3d63019d59f2e6f17b5244a4eb4c8ed55cc511e7e53a54019ecb3a57b3753fee",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "starbucks",
     "file": "starbucks.md",
     "description": "Global coffee retail brand. Four-tier green system, warm cream canvas, full-pill buttons.",
@@ -560,28 +880,60 @@
     "sourceUpdatedAt": "2026-04-20T10:48:31+03:00"
   },
   {
+    "brand": "storybook",
+    "file": "storybook.md",
+    "description": "UI component workshop. Midnight-navy home with pink and blue glows, bright white catalog pages.",
+    "templateHash": "sha256:0615ee0b5048745215b8a42fee63edfa740b6a4caf626b1735ef79596c38d9d9",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "stripe",
     "file": "stripe.md",
     "description": "Payment infrastructure. Signature purple gradients, weight-300 elegance.",
-    "templateHash": "sha256:91d47137698936f1b6ea66aa12cc9dfa412c2ef39adfad4e75bd276555cd8ee1",
-    "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
-    "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+    "templateHash": "sha256:645efe1e1a04ce04548e1f8d70c7231f8b4e1f627c83146e70e48778937f56bf",
+    "sourceCommit": "1bf9d0e1a7649650cf67848fe1c555d6aae32582",
+    "sourceUpdatedAt": "2026-11-13T18:50:24+00:00"
+  },
+  {
+    "brand": "suno",
+    "file": "suno.md",
+    "description": "AI music creation. Near-black listening room, ivory pill buttons, Editorial New serif.",
+    "templateHash": "sha256:e38b83820c80b8036a3cd71b03e4915c7ab47bb23b37a736f504cc366b972c17",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "supabase",
     "file": "supabase.md",
-    "description": "Open-source Firebase alternative. Dark emerald theme, code-first.",
-    "templateHash": "sha256:be87b430d8bdfa65712fd75ada485b1085d385453fc0987bb3844218fbce742d",
-    "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
-    "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+    "description": "Open-source Firebase alternative. White and near-black, single emerald CTA.",
+    "templateHash": "sha256:fbe35152a98aceca9148ae110620321f3046808a66b8f7b43cde5409309bacc3",
+    "sourceCommit": "3b3c4549c6afadcbf2b0350621aee8138867c930",
+    "sourceUpdatedAt": "2026-11-13T18:52:51+00:00"
   },
   {
     "brand": "superhuman",
     "file": "superhuman.md",
     "description": "Fast email client. Premium dark UI, keyboard-first, purple glow.",
-    "templateHash": "sha256:57c661e25232bbfaf7ce080e606cb68a7156df57b8bde6c9603746bfe9bc097d",
-    "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
-    "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+    "templateHash": "sha256:2f1a87bb389e1e8c96c1d146fba60002bc74a13a44547db8fb5d6c784802189d",
+    "sourceCommit": "3b3c4549c6afadcbf2b0350621aee8138867c930",
+    "sourceUpdatedAt": "2026-11-13T18:52:51+00:00"
+  },
+  {
+    "brand": "svelte",
+    "file": "svelte.md",
+    "description": "Web framework. Editorial near-white paper, DM Serif Display headlines, manual-like reading pages.",
+    "templateHash": "sha256:63fc3efd1c5823941527dae84024c10999c783862bcce0c84dd6c7f4a344cf42",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "tailwindcss",
+    "file": "tailwindcss.md",
+    "description": "Utility-first CSS framework. White drafting sheet with faint rules, huge tight Inter headlines.",
+    "templateHash": "sha256:c3e9249e4aaa277a28085079c23d36dbf3b12a96ca962b51e059076823e081b4",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "tesla",
@@ -600,9 +952,25 @@
     "sourceUpdatedAt": "2026-04-11T17:03:12+03:00"
   },
   {
+    "brand": "threads",
+    "file": "threads.md",
+    "description": "Social app by Meta. Monochrome content-first shell, black pill buttons, hairline post rows.",
+    "templateHash": "sha256:4a00346edc664fd0e2cfd54e2e85774a1a2cd30da04f9b184e9c0756dcba5413",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
+    "brand": "todoist",
+    "file": "todoist.md",
+    "description": "Task manager. Warm off-white page, Graphik headlines, single tactile red action.",
+    "templateHash": "sha256:0be6ff3182724ff0fc805c9d8cab5bcf224daa2de1fb23e7f6dd00f4091f2f41",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "together.ai",
     "file": "together.ai.md",
-    "description": "Open-source AI infrastructure. Technical, blueprint-style design.",
+    "description": "Open-source AI infrastructure. Near-black hero bands, orange-magenta-periwinkle gradient.",
     "templateHash": "sha256:2a0324f6f4b97c80dff6d0a695b4e7ee66bc0e7c7e094ae4cf1ec400b910d484",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -616,13 +984,28 @@
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
   },
   {
+    "brand": "v0",
+    "file": "v0.md",
+    "description": "AI app builder. Near-monochrome off-white canvas, single prompt box, tightly tracked Geist headlines.",
+    "templateHash": "sha256:24b4072237e43242667cf2f04102fc36488bd0bc55355552666c6598213b1632",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
+  },
+  {
     "brand": "vercel",
     "file": "vercel.md",
     "description": "Frontend deployment. Black and white precision, Geist font.",
-    "templateHash": "sha256:dc24fc143c2c1d33ec0b2f9a6d08411683c400d18040f8783363216ef48c5e53",
-    "sourceCommit": "29ffc8c271832ee084ba905d5527c12e9c47ff9f",
-    "sourceUpdatedAt": "2026-06-18T17:15:47+03:00",
-    "upstreamTemplateHash": "sha256:12d363de1be5656965c0dffc127dab1763d44970d0caf86feee887ad46073127"
+    "templateHash": "sha256:e17d893e4d7a90ef375840e4c4da480d59ad63806c323f4ee7e53d1d19b911e0",
+    "sourceCommit": "0c753ea4e44f1d04f41762dd263206e1227b99d4",
+    "sourceUpdatedAt": "2026-11-09T10:50:47-08:00"
+  },
+  {
+    "brand": "vite",
+    "file": "vite.md",
+    "description": "Frontend build tool. Dark hairline-ruled cells, grainy electric-violet texture.",
+    "templateHash": "sha256:ddec49468d57259da41b3d11bff8518f13d0f2c33f4a849b1f1e20c522ab964d",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "vodafone",
@@ -651,7 +1034,7 @@
   {
     "brand": "webflow",
     "file": "webflow.md",
-    "description": "Visual web builder. Blue-accented, polished marketing site aesthetic.",
+    "description": "Visual web builder. Near-black on white, five-color product accents.",
     "templateHash": "sha256:1719bc01fefe1a7b206f46e0abf9c56d875ccb0140f4994bbd490366dd8f021f",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
@@ -679,6 +1062,14 @@
     "templateHash": "sha256:437c9b83cf1b90702b31e94d7fd5b08e86173ed6b56039bf630ff693f3076698",
     "sourceCommit": "c1070839d86c9a6b6a0b95ffd4c12872358ff3f5",
     "sourceUpdatedAt": "2026-05-12T17:22:03+03:00"
+  },
+  {
+    "brand": "ysl",
+    "file": "ysl.md",
+    "description": "Luxury fashion house. Severe black-on-white storefront, small uppercase Helvetica, square corners.",
+    "templateHash": "sha256:61ec5add8245f1500ffed10c27a3b1266b422af1d3a59e2ee96c524067050e75",
+    "sourceCommit": null,
+    "sourceUpdatedAt": null
   },
   {
     "brand": "zapier",
