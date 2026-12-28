@@ -1,17 +1,17 @@
 {
-  "syncedAt": "2026-11-10T16:43:49.825172+00:00",
+  "syncedAt": "2026-12-28T15:54:47.048872+00:00",
   "github": {
     "repoUrl": "https://github.com/VoltAgent/awesome-design-md.git",
     "branch": "main",
-    "commit": "fcc70284932276d085f01ef9f83edde90b1258cb"
+    "commit": "990a5dcc995de6690a4af28ad65c2cad0b2eb475"
   },
   "package": {
     "spec": "getdesign@latest",
-    "version": "0.6.26",
-    "tarball": "getdesign-0.6.26.tgz"
+    "version": "0.6.27",
+    "tarball": "getdesign-0.6.27.tgz"
   },
   "templates": {
     "path": "references/templates",
-    "count": 86
+    "count": 135
   }
 }
